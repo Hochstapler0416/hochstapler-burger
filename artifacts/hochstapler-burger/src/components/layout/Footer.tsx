@@ -22,6 +22,9 @@ export function Footer() {
             <p className="text-muted-foreground max-w-xs">
               Echte Burgerliebe am Hafen. Handgemachte Craft Burger, regionales Fleisch und bester Bio-Käse aus Münster.
             </p>
+            <Link href="/gutscheine" className="text-accent font-semibold text-base underline underline-offset-4 hover:text-primary-foreground">
+              Gutscheine verschenken
+            </Link>
             <div className="flex space-x-4 pt-2">
               {/* [PLACEHOLDER] Social Links */}
               <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-sidebar-border flex items-center justify-center hover:bg-accent hover:text-primary transition-colors" aria-label="Instagram">

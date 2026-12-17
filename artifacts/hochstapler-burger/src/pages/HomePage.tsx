@@ -3,6 +3,7 @@ import { motion, type Variants, type Easing } from "framer-motion";
 import { Star, MapPin, Clock, Phone, ArrowRight } from "lucide-react";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { SEO } from "@/components/SEO";
+import { GiftVoucherTeaser } from "@/components/GiftVoucherTeaser";
 import heroBurger from "@/assets/images/hero-burger.jpg";
 import interiorBar from "@/assets/images/interior-main.jpg";
 import barImage from "@/assets/images/bar.jpg";
@@ -219,6 +220,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <GiftVoucherTeaser />
 
       {/* ABOUT TEASER */}
       <section className="py-24 md:py-36 bg-background overflow-hidden">

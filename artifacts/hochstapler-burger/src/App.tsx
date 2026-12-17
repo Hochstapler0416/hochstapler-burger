@@ -15,6 +15,7 @@ import AdminDashboardPage from "@/pages/AdminDashboardPage";
 import ReservierungPage from "@/pages/ReservierungPage";
 import SpecialsPage from "@/pages/SpecialsPage";
 import EnglishMenuPage from "@/pages/EnglishMenuPage";
+import GutscheinePage from "@/pages/GutscheinePage";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -24,6 +25,7 @@ function Router() {
     <Switch>
       <Route path="/" component={HomePage} />
       <Route path="/speisekarte" component={SpeisekartePage} />
+      <Route path="/gutscheine" component={GutscheinePage} />
       <Route path="/ueber-uns" component={UeberUnsPage} />
       <Route path="/galerie" component={GaleriePage} />
       <Route path="/kontakt" component={KontaktPage} />

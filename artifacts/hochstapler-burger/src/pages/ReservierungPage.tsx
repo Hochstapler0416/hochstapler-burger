@@ -13,6 +13,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
 import { ResmioWidget } from "@/components/ResmioWidget";
+import { GiftVoucherTeaser } from "@/components/GiftVoucherTeaser";
 
 const ease: Easing = "easeOut";
 
@@ -313,6 +314,8 @@ export default function ReservierungPage() {
           </div>
         </motion.section>
       )}
+
+      <GiftVoucherTeaser />
 
       {/* INFO BAR */}
       <section className="py-12 bg-primary">

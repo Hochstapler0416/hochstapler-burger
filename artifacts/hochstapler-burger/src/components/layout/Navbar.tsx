@@ -7,6 +7,7 @@ import logoSrc from "@/assets/images/logo-weiss.png";
 const navLinks = [
   { href: "/", label: "Startseite" },
   { href: "/speisekarte", label: "Speisekarte" },
+  { href: "/gutscheine", label: "Gutscheine" },
   { href: "/specials", label: "Specials" },
   { href: "/ueber-uns", label: "Über uns" },
   { href: "/kontakt", label: "Kontakt" },
@@ -49,7 +50,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -77,7 +78,9 @@ export function Navbar() {
           <button
             className="lg:hidden text-primary-foreground p-2"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            aria-label="Toggle menu"
+            aria-label={mobileMenuOpen ? "Menü schließen" : "Menü öffnen"}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="main-mobile-menu"
           >
             {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -86,8 +89,10 @@ export function Navbar() {
 
       {/* Mobile Nav */}
       <div
-        className={`lg:hidden absolute top-full left-0 right-0 bg-primary/95 backdrop-blur-md transition-all duration-300 overflow-hidden ${
-          mobileMenuOpen ? "max-h-[400px] border-t border-primary-border/10" : "max-h-0"
+        id="main-mobile-menu"
+        inert={!mobileMenuOpen}
+        className={`lg:hidden absolute top-full left-0 right-0 bg-primary/95 backdrop-blur-md transition-all duration-300 ${
+          mobileMenuOpen ? "max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-primary-border/10" : "max-h-0 overflow-hidden"
         }`}
       >
         <div className="flex flex-col px-4 py-4 gap-4">
