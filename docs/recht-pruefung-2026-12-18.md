@@ -10,7 +10,7 @@ Geprüft wurde der Stand der Restaurantwebsite auf dem Render-Zweig `render-wied
 - Beispiel-USt-ID entfernt. **Die echte USt-ID fehlt weiterhin und muss nachgetragen werden, wenn eine solche Nummer vorhanden ist. Das Impressum ist damit noch nicht abschließend vervollständigt.** Eine persönliche Steuernummer gehört hier nicht hinein.
 - Datenschutz an die tatsächlichen Dienste angepasst: Render/Frankfurt und mögliche Drittlandverarbeitung, Host-Europe-E-Mail, Kontakt- und Gruppenanfragen, resmio, Yovite sowie Admin-Zugangstoken.
 - Google-Schriftabrufe durch lokale Schriftdateien samt SIL-OFL-Lizenzen ersetzt; externes Flaggenbild durch Text ersetzt.
-- resmio bleibt bis zur freiwilligen Aktivierung vollständig ungeladen. Danach wird der offizielle iframe-Endpunkt verwendet. Widerruf lädt die Seite ohne aktiviertes Modul neu. Telefon/E-Mail bleiben als Alternativen verfügbar. Bestehende Drittanbieter-Cookies werden dadurch nicht automatisch gelöscht.
+- Bei der vertieften Prüfung enthielt das echte resmio-Widget Google Analytics. Die zunächst vorbereitete Zustimmungslösung wurde deshalb durch einen normalen externen Buchungslink ersetzt. Im endgültigen Stand existieren weder resmio-iframe noch Drittanbieter-Script auf unserer Reservierungsseite. Telefon/E-Mail bleiben als Alternativen verfügbar. Auf der externen Buchungsseite gelten die Hinweise von resmio; deren Analytics-Nutzung wird vor dem Link und im Datenschutz genannt.
 - Datenschutzhinweise unmittelbar bei beiden Formularen ergänzt. Keine Pflicht-Einwilligung für die Bearbeitung einer vertragsbezogenen Anfrage hinzugefügt.
 - Instagram-Ziel durch zwei Branchenverzeichnisse zugeordnet. Facebook-Platzhalter entfernt; ein älterer Facebook-Auftritt ist öffentlich dokumentiert, sein aktueller Zustand konnte nicht verifiziert werden.
 - Mobile Schnellaktionen mit Links zur Speisekarte, Reservierung und Telefon eingebaut. Platz für Leiste und Gerätesicherheitsabstand vorgesehen.
@@ -25,7 +25,7 @@ Geprüft wurde der Stand der Restaurantwebsite auf dem Render-Zweig `render-wied
 
 ## Prüfungen und Grenzen
 
-Produktionsbuild einschließlich TypeScript-Prüfungen erfolgreich. Komponentenprüfung: kein iframe/Script vor Zustimmung; korrekter resmio-Endpunkt nach Zustimmung; Telefon/E-Mail-Alternativen; Widerruf und erneute Abfrage beim nächsten Besuch. Datenschutzlinks von resmio und Yovite sowie Reservierungs-Endpunkt per HTTP erfolgreich geprüft. Keine Reservierung, Nachricht oder Bestellung abgesendet. Browserhilfe ist nicht verfügbar; daher keine visuelle Handyprüfung und kein echter Browser-Netzwerkmitschnitt möglich. Ein Komponenten- oder HTTP-Test ersetzt diese Prüfungen nicht.
+Produktionsbuild einschließlich TypeScript-Prüfungen erfolgreich. Komponentenprüfung des endgültigen Stands: kein iframe/Script, korrekter externer resmio-Buchungslink mit neuem Tab und Referrer-Schutz sowie Telefon/E-Mail-Alternativen. Keine lokale Einwilligungsspeicherung erforderlich, da das Modul nicht eingebettet wird. Datenschutzlinks von resmio und Yovite sowie Reservierungs-Endpunkt per HTTP erfolgreich geprüft. Keine Reservierung, Nachricht oder Bestellung abgesendet. Browserhilfe ist nicht verfügbar; daher keine visuelle Handyprüfung und kein echter Browser-Netzwerkmitschnitt möglich. Ein Komponenten- oder HTTP-Test ersetzt diese Prüfungen nicht.
 
 ## Quellen
 

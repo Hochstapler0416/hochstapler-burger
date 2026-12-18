@@ -155,7 +155,7 @@ export default function ReservierungPage() {
           className="pb-20 bg-background"
         >
           <div className="container mx-auto px-4 md:px-6 max-w-xl pt-6">
-            <ResmioWidget facilityId="hochstapler" height="580px" />
+            <ResmioWidget facilityId="hochstapler" />
           </div>
         </motion.section>
       )}

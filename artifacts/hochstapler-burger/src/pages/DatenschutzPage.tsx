@@ -52,8 +52,7 @@ export default function DatenschutzPage() {
             <p>
               An diese Kontaktdaten können Sie sich auch bei Datenschutzfragen sowie zur
               Ausübung Ihrer Rechte wenden. Diese Hinweise betreffen unsere Website,
-              die Kontakt- und Gruppenanfrageformulare sowie die verlinkten bzw. auf Wunsch
-              geladenen Dienste.
+              die Kontakt- und Gruppenanfrageformulare sowie die verlinkten Dienste.
             </p>
 
             <h2>2. Website, Hosting und technische Daten</h2>
@@ -123,37 +122,35 @@ export default function DatenschutzPage() {
               In diesen Fällen wird die Verwendung auf den jeweiligen Aufbewahrungszweck beschränkt.
             </p>
 
-            <h2 id="resmio" className="scroll-mt-28">4. Online-Reservierung mit resmio</h2>
+            <h2 id="resmio" className="scroll-mt-28">4. Online-Reservierung bei resmio</h2>
             <p>
-              Für die Online-Tischreservierung nutzen wir resmio GmbH, Katzwanger Straße 150,
-              90461 Nürnberg. Das Reservierungsmodul wird erst geladen, wenn Sie ausdrücklich
-              „Zustimmen und Reservierung laden“ wählen. Vor dieser Aktivierung wird keine
-              Verbindung zu resmio durch das Modul hergestellt.
+              Für die Online-Tischreservierung verlinken wir auf resmio GmbH, Katzwanger
+              Straße 150, 90461 Nürnberg. Auf unserer Reservierungsseite ist kein resmio-Modul
+              eingebettet. Bevor Sie den Buchungslink öffnen, lädt unsere Website keine
+              Inhalte von resmio und übermittelt durch diesen Link keine Daten an den Anbieter.
             </p>
             <p>
-              Bei der Aktivierung werden technische Daten wie IP-Adresse und Browserdaten an
-              resmio übertragen. Das Modul kann Cookies und ähnliche Speichertechniken verwenden.
-              Das Laden des optionalen Moduls erfolgt auf Grundlage Ihrer Einwilligung nach
-              Art. 6 Abs. 1 lit. a DSGVO und, soweit auf Ihrem Endgerät Informationen gespeichert
-              oder ausgelesen werden, § 25 Abs. 1 TDDDG.
+              Beim Öffnen des Links verlassen Sie unsere Website und rufen die Buchungsseite
+              von resmio auf. Dort werden technische Verbindungsdaten sowie die von Ihnen
+              eingegebenen Reservierungs- und Kontaktdaten verarbeitet, insbesondere Name,
+              E-Mail-Adresse, Telefonnummer, Termin und Personenzahl. Die Bearbeitung der
+              Reservierung durch uns beruht auf Art. 6 Abs. 1 lit. b DSGVO.
+              Sie können stattdessen telefonisch oder per E-Mail reservieren.
             </p>
             <p>
-              Ihre Entscheidung wird nicht dauerhaft im Browser gespeichert. Sie können das
-              Modul über „Reservierungsmodul schließen und Einwilligung widerrufen“ jederzeit
-              für die Zukunft deaktivieren; dabei wird die Seite neu geladen. Die bis zum
-              Widerruf erfolgte Verarbeitung bleibt rechtmäßig. Bereits beim Anbieter vorhandene
-              Daten oder Cookies werden dadurch nicht automatisch gelöscht. Sie können stattdessen
-              jederzeit telefonisch oder per E-Mail reservieren.
+              Auf der Buchungsseite setzt resmio nach eigenen Angaben auch Google Analytics 4
+              zur Messung von Widgetaufrufen ein, wobei Cookies verwendet werden und eine
+              Datenverarbeitung durch Google einschließlich möglicher Übermittlungen in die USA
+              stattfinden kann. Diese Inhalte und Speichertechniken werden nicht in unsere
+              Website eingebettet. Informationen zu dieser Verarbeitung, Empfängern und
+              Drittlandgarantien finden Sie in den <a href="https://www.resmio.com/datenschutz/" target="_blank" rel="noopener noreferrer">Datenschutzhinweisen von resmio</a>.
             </p>
             <p>
-              Für die anschließende Buchung werden die von Ihnen eingegebenen Reservierungs- und
-              Kontaktdaten verarbeitet, insbesondere Name, E-Mail-Adresse, Telefonnummer,
-              Termin und Personenzahl. Die Bearbeitung der Reservierung beruht auf
-              Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden so lange benötigt, wie dies zur
-              Abwicklung der Reservierung und etwaiger Rückfragen erforderlich ist; gesetzliche
-              Aufbewahrungspflichten und die Sicherung von Rechtsansprüchen bleiben unberührt.
-              Weitere Informationen zu Empfängern und Verarbeitungen durch resmio stehen in den{" "}
-              <a href="https://www.resmio.com/datenschutz/" target="_blank" rel="noopener noreferrer">Datenschutzhinweisen von resmio</a>.
+              Reservierungsdaten werden so lange benötigt, wie dies zur Abwicklung der Buchung
+              und etwaiger Rückfragen erforderlich ist; gesetzliche Aufbewahrungspflichten und
+              die Sicherung von Rechtsansprüchen bleiben unberührt. Für Auskunft oder Löschung
+              Ihrer bei uns geführten Reservierungsdaten können Sie die unter Ziffer 1 genannten
+              Kontaktdaten verwenden.
             </p>
 
             <h2>5. Gutscheine über Yovite</h2>
@@ -178,7 +175,7 @@ export default function DatenschutzPage() {
               Die verwendeten Schriftarten werden lokal über unseren Webserver ausgeliefert.
               Zum Laden dieser Schriften wird keine Verbindung zu Google hergestellt.
               Auf der Website selbst setzen wir keine Analyse- oder Werbe-Trackingdienste ein.
-              Für das auf Wunsch aktivierte Reservierungsmodul gelten die Hinweise unter Ziffer 4.
+              Für den Besuch der externen Reservierungsseite gelten die Hinweise unter Ziffer 4.
             </p>
             <p>
               Instagram und Google Maps sind als einfache externe Links eingebunden. Wir laden
