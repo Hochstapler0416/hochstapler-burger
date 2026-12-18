@@ -330,7 +330,9 @@ export default function KontaktPage() {
                       {sending ? "Wird gesendet…" : "Nachricht senden"}
                     </Button>
                     <p className="text-muted-foreground text-xs text-center">
-                      Dieses Formular ist für allgemeine Anfragen. Für Reservierungen nutzen Sie bitte die E-Mail oben.
+                      Wir verwenden Ihre Angaben zur Bearbeitung Ihrer Anfrage und leiten sie per E-Mail an unser Restaurant weiter.
+                      Hinweise zu Empfängern, Speicherdauer und Ihren Rechten finden Sie in der{" "}
+                      <a href="/datenschutz#kontakt" className="underline underline-offset-4">Datenschutzerklärung</a>.
                     </p>
                   </form>
                 </Form>

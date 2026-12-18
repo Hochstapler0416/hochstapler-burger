@@ -151,7 +151,7 @@ export default function SpeisekartePage() {
               href="/menu"
               className="hidden md:flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-muted-foreground hover:text-accent transition-colors pr-2"
             >
-              <img src="https://flagcdn.com/gb.svg" alt="EN" className="w-5 h-3.5 object-cover" />
+              <span aria-hidden="true">EN</span>
               English Menu
             </a>
           </div>

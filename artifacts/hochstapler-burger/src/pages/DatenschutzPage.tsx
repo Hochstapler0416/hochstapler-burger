@@ -1,8 +1,14 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { MainLayout } from "@/components/layout/MainLayout";
 import { SEO } from "@/components/SEO";
 
 export default function DatenschutzPage() {
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+
   return (
     <MainLayout>
       <SEO
@@ -31,216 +37,201 @@ export default function DatenschutzPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
           >
 
-            <h2>1. Datenschutz auf einen Blick</h2>
-            <h3>Allgemeine Hinweise</h3>
-            <p>
-              Die folgenden Hinweise geben einen einfachen Überblick darüber, was mit Ihren
-              personenbezogenen Daten passiert, wenn Sie diese Website besuchen. Personenbezogene
-              Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können.
-              Ausführliche Informationen zum Thema Datenschutz entnehmen Sie unserer unter diesem
-              Text aufgeführten Datenschutzerklärung.
-            </p>
+            <p><strong>Stand: 18. Dezember 2026</strong></p>
 
-            <h3>Datenerfassung auf dieser Website</h3>
-            <p>
-              <strong>Wer ist verantwortlich für die Datenerfassung auf dieser Website?</strong><br />
-              Die Datenverarbeitung auf dieser Website erfolgt durch den Websitebetreiber.
-              Dessen Kontaktdaten können Sie dem Impressum dieser Website entnehmen.
-            </p>
-            <p>
-              <strong>Wie erfassen wir Ihre Daten?</strong><br />
-              Ihre Daten werden zum einen dadurch erhoben, dass Sie uns diese mitteilen, z.B. durch
-              Eingabe in ein Kontaktformular. Andere Daten werden automatisch oder nach Ihrer
-              Einwilligung beim Besuch der Website durch unsere IT-Systeme erfasst. Das sind vor
-              allem technische Daten (z.B. Internetbrowser, Betriebssystem oder Uhrzeit des
-              Seitenaufrufs).
-            </p>
-            <p>
-              <strong>Wofür nutzen wir Ihre Daten?</strong><br />
-              Ein Teil der Daten wird erhoben, um eine fehlerfreie Bereitstellung der Website zu
-              gewährleisten. Andere Daten können zur Beantwortung Ihrer Anfragen genutzt werden.
-            </p>
-            <p>
-              <strong>Welche Rechte haben Sie bezüglich Ihrer Daten?</strong><br />
-              Sie haben jederzeit das Recht, unentgeltlich Auskunft über Herkunft, Empfänger und
-              Zweck Ihrer gespeicherten personenbezogenen Daten zu erhalten. Sie haben außerdem ein
-              Recht, die Berichtigung oder Löschung dieser Daten zu verlangen. Wenn Sie eine
-              Einwilligung zur Datenverarbeitung erteilt haben, können Sie diese Einwilligung
-              jederzeit für die Zukunft widerrufen. Außerdem haben Sie das Recht, unter bestimmten
-              Umständen die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten zu verlangen.
-              Des Weiteren steht Ihnen ein Beschwerderecht bei der zuständigen Aufsichtsbehörde zu.
-            </p>
-
-            <h2>2. Hosting</h2>
-            <p>
-              Diese Website wird bei <strong>Replit, Inc.</strong> (600 Townsend Street, Suite 500,
-              San Francisco, CA 94103, USA) gehostet. Details entnehmen Sie der Datenschutzerklärung
-              von Replit:{" "}
-              <a href="https://replit.com/site/privacy" target="_blank" rel="noopener noreferrer">
-                https://replit.com/site/privacy
-              </a>
-            </p>
-            <p>
-              Rechtsgrundlage für die Verarbeitung ist Art. 6 Abs. 1 lit. f DSGVO. Der
-              Websitebetreiber hat ein berechtigtes Interesse an einer möglichst fehlerfreien
-              Darstellung und Optimierung seiner Website.
-            </p>
-
-            <h2>3. Verantwortliche Stelle (Art. 13 DSGVO)</h2>
+            <h2>1. Verantwortlicher und Kontakt</h2>
             <p>
               Hochstapler GmbH &amp; Co. KG<br />
-              Egbert-Snoek-Straße 1<br />
-              48155 Münster<br />
-              Telefon: <a href="tel:+4925128746555">+49 251 – 287 46 555</a><br />
-              E-Mail: <a href="mailto:info@hochstapler-burger.de">info@hochstapler-burger.de</a>
+              Egbert-Snoek-Straße 1, 48155 Münster<br />
+              Vertreten durch die Hochstapler Verwaltungs-GmbH, diese vertreten durch die
+              Geschäftsführer Franz-Ludwig Feldhaus und Tim Snoek.<br />
+              Restaurant: Hafenweg 8, 48155 Münster<br />
+              Telefon: <a href="tel:+4925128746555">0251 287 46 555</a><br />
+              E-Mail: <a href="mailto:reservierung@hochstapler-burger.de">reservierung@hochstapler-burger.de</a>
+            </p>
+            <p>
+              An diese Kontaktdaten können Sie sich auch bei Datenschutzfragen sowie zur
+              Ausübung Ihrer Rechte wenden. Diese Hinweise betreffen unsere Website,
+              die Kontakt- und Gruppenanfrageformulare sowie die verlinkten bzw. auf Wunsch
+              geladenen Dienste.
             </p>
 
-            <h2>4. Datenerfassung auf dieser Website</h2>
-
-            <h3>Server-Log-Dateien</h3>
+            <h2>2. Website, Hosting und technische Daten</h2>
             <p>
-              Der Provider der Seiten erhebt und speichert automatisch Informationen in sogenannten
-              Server-Log-Dateien, die Ihr Browser automatisch an uns übermittelt. Dies sind:
-            </p>
-            <ul>
-              <li>Browsertyp und Browserversion</li>
-              <li>verwendetes Betriebssystem</li>
-              <li>Referrer URL</li>
-              <li>Hostname des zugreifenden Rechners</li>
-              <li>Uhrzeit der Serveranfrage</li>
-              <li>IP-Adresse</li>
-            </ul>
-            <p>
-              Diese Daten werden nicht mit anderen Datenquellen zusammengeführt. Die Erfassung dieser
-              Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO. Der Websitebetreiber hat
-              ein berechtigtes Interesse an der technisch fehlerfreien Darstellung und der Optimierung
-              seiner Website — hierzu müssen die Server-Log-Files erfasst werden.
-            </p>
-
-            <h3>Kontaktformular</h3>
-            <p>
-              Wenn Sie uns per Kontaktformular Anfragen zukommen lassen, werden Ihre Angaben aus dem
-              Anfrageformular inklusive der von Ihnen dort angegebenen Kontaktdaten zwecks Bearbeitung
-              der Anfrage und für den Fall von Anschlussfragen bei uns gespeichert. Diese Daten geben
-              wir nicht ohne Ihre Einwilligung weiter.
+              Wir betreiben die Website und ihre Datenbank bei Render Services, Inc., USA.
+              Für unseren Webserver und die Datenbank ist die Region Frankfurt gewählt.
+              Beim Abruf der Website werden technisch erforderliche Verbindungsdaten,
+              insbesondere Ihre IP-Adresse, die angeforderte Adresse und der Zeitpunkt
+              des Zugriffs, verarbeitet. Technische Protokolle enthalten außerdem Angaben
+              über erfolgreiche und fehlgeschlagene Anfragen.
             </p>
             <p>
-              Die Verarbeitung dieser Daten erfolgt auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO,
-              sofern Ihre Anfrage mit der Erfüllung eines Vertrags zusammenhängt oder zur Durchführung
-              vorvertraglicher Maßnahmen erforderlich ist. In allen übrigen Fällen beruht die
-              Verarbeitung auf unserem berechtigten Interesse an der effektiven Bearbeitung der an uns
-              gerichteten Anfragen (Art. 6 Abs. 1 lit. f DSGVO) oder auf Ihrer Einwilligung
-              (Art. 6 Abs. 1 lit. a DSGVO), sofern diese abgefragt wurde.
+              Zweck ist die Auslieferung der Website sowie die Gewährleistung von Stabilität,
+              Sicherheit und Fehlerbehebung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO;
+              unser berechtigtes Interesse liegt im sicheren und zuverlässigen Betrieb.
+              Die Anwendungsprotokolle im derzeit verwendeten Render-Workspace sind für
+              sieben Tage verfügbar. Bei einem Sicherheitsvorfall können relevante Daten
+              zur Aufklärung und Rechtsverfolgung länger benötigt werden.
+              Nachrichteninhalte aus den Formularen werden nicht in unseren Anwendungsprotokollen gespeichert.
             </p>
             <p>
-              Die von Ihnen im Kontaktformular eingegebenen Daten verbleiben bei uns, bis Sie uns zur
-              Löschung auffordern, Ihre Einwilligung zur Speicherung widerrufen oder der Zweck für die
-              Datenspeicherung entfällt (z.B. nach abgeschlossener Bearbeitung Ihrer Anfrage). Zwingende
-              gesetzliche Bestimmungen — insbesondere Aufbewahrungsfristen — bleiben unberührt.
+              Render ist ein US-Anbieter. Auch bei einer Serverregion in Deutschland können
+              Zugriffe und Verarbeitungen durch Render oder dessen Unterauftragnehmer außerhalb
+              des Europäischen Wirtschaftsraums stattfinden. Das von Render bereitgestellte
+              Data Processing Addendum sieht für Drittlandübermittlungen das Data Privacy
+              Framework, soweit anwendbar, bzw. EU-Standardvertragsklauseln vor. Informationen
+              zu diesen Garantien und den Verarbeitungsbedingungen finden Sie im{" "}
+              <a href="https://render.com/dpa" target="_blank" rel="noopener noreferrer">Data Processing Addendum</a>{" "}
+              und in den <a href="https://render.com/privacy" target="_blank" rel="noopener noreferrer">Datenschutzhinweisen von Render</a>.
+            </p>
+            <p>
+              Zum Schutz vor missbräuchlichen Formular- und Anmeldeanfragen wird die IP-Adresse
+              vorübergehend mit einem Anfragezähler verarbeitet. Das jeweilige Zeitfenster
+              beträgt 15 Minuten; abgelaufene Einträge werden bei folgenden Anfragen aus dem
+              Arbeitsspeicher entfernt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+              (Schutz vor Spam und unberechtigten Zugriffen).
             </p>
 
-            <h3>Cookies</h3>
+            <h2 id="kontakt" className="scroll-mt-28">3. Kontakt, E-Mail und Gruppenanfragen</h2>
             <p>
-              Diese Website verwendet ausschließlich technisch notwendige Cookies, die für den Betrieb
-              der Website erforderlich sind. Es werden keine Tracking-Cookies, Werbe-Cookies oder
-              Cookies zu Analysezwecken eingesetzt. Technisch notwendige Cookies können nicht
-              deaktiviert werden, da ohne sie die Website nicht ordnungsgemäß funktioniert.
+              Im Kontaktformular verarbeiten wir Ihren Namen, Ihre E-Mail-Adresse, den Betreff
+              und Ihre Nachricht. Bei einer Gruppenanfrage kommen Telefonnummer, Personenzahl,
+              gewünschtes Datum und Uhrzeit sowie freiwillige Angaben zu Anlass und Anmerkungen
+              hinzu. Diese Daten werden per E-Mail an unser Restaurant übermittelt und zur
+              Bearbeitung Ihrer Anfrage und gegebenenfalls für Rückfragen genutzt.
+              Eine zusätzliche Speicherung der Formularnachrichten in der Website-Datenbank erfolgt nicht.
             </p>
             <p>
-              Rechtsgrundlage für den Einsatz technisch notwendiger Cookies ist Art. 6 Abs. 1 lit. f
-              DSGVO (berechtigtes Interesse am Betrieb der Website).
+              Für den E-Mail-Versand und die Postfächer verwenden wir Host Europe GmbH,
+              c/o Spaces, Gertrudenstraße 30–36, 50667 Köln. Host Europe verarbeitet dabei
+              Nachrichten und die für den Transport benötigten Absender-, Empfänger- und
+              Verbindungsdaten. Weitere Informationen: <a href="https://www.hosteurope.de/AGB/Datenschutzerklaerung/" target="_blank" rel="noopener noreferrer">Datenschutzhinweise von Host Europe</a>.
             </p>
-
-            <h3>SSL- bzw. TLS-Verschlüsselung</h3>
             <p>
-              Diese Seite nutzt aus Sicherheitsgründen und zum Schutz der Übertragung vertraulicher
-              Inhalte eine SSL- bzw. TLS-Verschlüsselung. Eine verschlüsselte Verbindung erkennen Sie
-              daran, dass die Adresszeile des Browsers von „http://" auf „https://" wechselt und an
-              dem Schloss-Symbol in Ihrer Browserzeile. Wenn die SSL- bzw. TLS-Verschlüsselung
-              aktiviert ist, können die Daten, die Sie an uns übermitteln, nicht von Dritten mitgelesen
-              werden.
+              Bei vertragsbezogenen Anfragen und Reservierungen ist Art. 6 Abs. 1 lit. b DSGVO
+              die Rechtsgrundlage. Allgemeine Anfragen bearbeiten wir auf Grundlage von
+              Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt in der Beantwortung
+              der an uns gerichteten Anliegen. Die im Formular als erforderlich gekennzeichneten
+              Angaben benötigen wir zur Bearbeitung. Ohne diese Angaben können Sie das Formular
+              nicht absenden; alternativ können Sie uns telefonisch kontaktieren.
             </p>
-
-            <h2>5. Ihre Rechte als betroffene Person</h2>
-
-            <h3>Recht auf Auskunft (Art. 15 DSGVO)</h3>
             <p>
-              Sie haben das Recht, eine Bestätigung darüber zu verlangen, ob Sie betreffende
-              personenbezogene Daten verarbeitet werden, sowie Auskunft über diese Daten und weitere
-              Informationen gemäß Art. 15 DSGVO zu erhalten.
-            </p>
-
-            <h3>Recht auf Berichtigung (Art. 16 DSGVO)</h3>
-            <p>
-              Sie haben das Recht, unverzüglich die Berichtigung Sie betreffender unrichtiger
-              personenbezogener Daten zu verlangen.
+              Wir speichern die Korrespondenz so lange, wie dies für die Bearbeitung und
+              anschließende Klärung erforderlich ist. Anschließend wird sie gelöscht, sofern
+              keine gesetzlichen Aufbewahrungspflichten bestehen oder eine weitere Aufbewahrung
+              zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich ist.
+              In diesen Fällen wird die Verwendung auf den jeweiligen Aufbewahrungszweck beschränkt.
             </p>
 
-            <h3>Recht auf Löschung (Art. 17 DSGVO)</h3>
+            <h2 id="resmio" className="scroll-mt-28">4. Online-Reservierung mit resmio</h2>
             <p>
-              Sie haben das Recht, zu verlangen, dass Sie betreffende personenbezogene Daten unverzüglich
-              gelöscht werden, sofern einer der in Art. 17 DSGVO genannten Gründe vorliegt.
+              Für die Online-Tischreservierung nutzen wir resmio GmbH, Katzwanger Straße 150,
+              90461 Nürnberg. Das Reservierungsmodul wird erst geladen, wenn Sie ausdrücklich
+              „Zustimmen und Reservierung laden“ wählen. Vor dieser Aktivierung wird keine
+              Verbindung zu resmio durch das Modul hergestellt.
+            </p>
+            <p>
+              Bei der Aktivierung werden technische Daten wie IP-Adresse und Browserdaten an
+              resmio übertragen. Das Modul kann Cookies und ähnliche Speichertechniken verwenden.
+              Das Laden des optionalen Moduls erfolgt auf Grundlage Ihrer Einwilligung nach
+              Art. 6 Abs. 1 lit. a DSGVO und, soweit auf Ihrem Endgerät Informationen gespeichert
+              oder ausgelesen werden, § 25 Abs. 1 TDDDG.
+            </p>
+            <p>
+              Ihre Entscheidung wird nicht dauerhaft im Browser gespeichert. Sie können das
+              Modul über „Reservierungsmodul schließen und Einwilligung widerrufen“ jederzeit
+              für die Zukunft deaktivieren; dabei wird die Seite neu geladen. Die bis zum
+              Widerruf erfolgte Verarbeitung bleibt rechtmäßig. Bereits beim Anbieter vorhandene
+              Daten oder Cookies werden dadurch nicht automatisch gelöscht. Sie können stattdessen
+              jederzeit telefonisch oder per E-Mail reservieren.
+            </p>
+            <p>
+              Für die anschließende Buchung werden die von Ihnen eingegebenen Reservierungs- und
+              Kontaktdaten verarbeitet, insbesondere Name, E-Mail-Adresse, Telefonnummer,
+              Termin und Personenzahl. Die Bearbeitung der Reservierung beruht auf
+              Art. 6 Abs. 1 lit. b DSGVO. Die Daten werden so lange benötigt, wie dies zur
+              Abwicklung der Reservierung und etwaiger Rückfragen erforderlich ist; gesetzliche
+              Aufbewahrungspflichten und die Sicherung von Rechtsansprüchen bleiben unberührt.
+              Weitere Informationen zu Empfängern und Verarbeitungen durch resmio stehen in den{" "}
+              <a href="https://www.resmio.com/datenschutz/" target="_blank" rel="noopener noreferrer">Datenschutzhinweisen von resmio</a>.
             </p>
 
-            <h3>Recht auf Einschränkung der Verarbeitung (Art. 18 DSGVO)</h3>
+            <h2>5. Gutscheine über Yovite</h2>
             <p>
-              Sie haben das Recht, die Einschränkung der Verarbeitung Ihrer personenbezogenen Daten
-              zu verlangen, wenn eine der Voraussetzungen des Art. 18 DSGVO gegeben ist.
+              Unsere Gutscheinseite verlinkt auf den Gutscheinshop von Yovite.com Gutscheinsysteme,
+              Graf e.K., Forsmannstraße 8-b, 22303 Hamburg. Das Gutscheinmotiv wird von unserem
+              eigenen Webserver geladen. Ein Besuch unserer Gutscheinseite allein übermittelt
+              deshalb keine Daten an Yovite.
+            </p>
+            <p>
+              Erst beim Öffnen des Shops verlassen Sie unsere Website. Yovite verarbeitet dort
+              die für Bestellung, Zahlung und Zustellung benötigten Daten. Zahlungs- oder
+              Bestelldaten werden nicht über ein Formular unserer Website erfasst. Maßgeblich
+              für die Verarbeitung im Shop sind die <a href="https://yovite.com/de/yovite/Datenschutz.html" target="_blank" rel="noopener noreferrer">Datenschutzhinweise von Yovite</a>.
+              Soweit wir Daten für die Einlösung Ihres Gutscheins benötigen, verarbeiten wir
+              diese zur Vertragserfüllung nach Art. 6 Abs. 1 lit. b DSGVO und zur Erfüllung
+              gesetzlicher Pflichten nach Art. 6 Abs. 1 lit. c DSGVO.
             </p>
 
-            <h3>Recht auf Datenübertragbarkeit (Art. 20 DSGVO)</h3>
+            <h2>6. Schriften, soziale Medien und Kartenlinks</h2>
             <p>
-              Sie haben das Recht, die Sie betreffenden personenbezogenen Daten in einem strukturierten,
-              gängigen und maschinenlesbaren Format zu erhalten, sofern die Verarbeitung auf einer
-              Einwilligung oder einem Vertrag beruht.
+              Die verwendeten Schriftarten werden lokal über unseren Webserver ausgeliefert.
+              Zum Laden dieser Schriften wird keine Verbindung zu Google hergestellt.
+              Auf der Website selbst setzen wir keine Analyse- oder Werbe-Trackingdienste ein.
+              Für das auf Wunsch aktivierte Reservierungsmodul gelten die Hinweise unter Ziffer 4.
+            </p>
+            <p>
+              Instagram und Google Maps sind als einfache externe Links eingebunden. Wir laden
+              keine Instagram-Beiträge und keine Google-Karte automatisch in unsere Seiten.
+              Erst wenn Sie einen solchen Link öffnen, wird eine Verbindung zum jeweiligen
+              Anbieter hergestellt; dessen Datenschutzhinweise gelten für den Besuch dort.
+              Es werden keine Social-Media-Plugins automatisch geladen.
             </p>
 
-            <h3>Widerspruchsrecht (Art. 21 DSGVO)</h3>
+            <h2>7. Browser-Speicher im Adminbereich</h2>
             <p>
-              Sie haben das Recht, aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
-              jederzeit gegen die Verarbeitung Sie betreffender personenbezogener Daten, die auf
-              Grundlage von Art. 6 Abs. 1 lit. f DSGVO erfolgt, Widerspruch einzulegen.
+              Nach erfolgreicher Anmeldung wird ein Zugangstoken im lokalen Speicher Ihres
+              Browsers gespeichert, damit berechtigte Mitarbeitende die Speisekarte verwalten
+              können. Der Token ist sieben Tage gültig und wird beim Abmelden entfernt.
+              Er kann auch durch Löschen der Website-Daten im Browser entfernt werden.
+              Ohne diesen Token ist die angemeldete Nutzung des Adminbereichs nicht möglich.
+              Rechtsgrundlagen sind § 25 Abs. 2 Nr. 2 TDDDG für den ausdrücklich gewünschten
+              Zugriff und Art. 6 Abs. 1 lit. f DSGVO für die sichere Zugangsverwaltung.
             </p>
 
-            <h3>Recht auf Widerruf einer Einwilligung</h3>
+            <h2>8. Ihre Rechte</h2>
             <p>
-              Viele Datenverarbeitungsvorgänge sind nur mit Ihrer ausdrücklichen Einwilligung möglich.
-              Sie können eine bereits erteilte Einwilligung jederzeit widerrufen. Die Rechtmäßigkeit
-              der bis zum Widerruf erfolgten Datenverarbeitung bleibt vom Widerruf unberührt.
+              Unter den jeweiligen gesetzlichen Voraussetzungen haben Sie das Recht auf Auskunft
+              (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der
+              Verarbeitung (Art. 18) und Datenübertragbarkeit (Art. 20).
+              Sie können eine erteilte Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen,
+              ohne dass die Rechtmäßigkeit der vorherigen Verarbeitung berührt wird.
+            </p>
+            <p>
+              <strong>Widerspruchsrecht:</strong> Soweit eine Verarbeitung auf Art. 6 Abs. 1 lit. f
+              DSGVO beruht, können Sie aus Gründen, die sich aus Ihrer besonderen Situation ergeben,
+              jederzeit widersprechen (Art. 21 DSGVO). Wir verarbeiten die betreffenden Daten dann
+              nicht weiter, es sei denn, es liegen zwingende schutzwürdige Gründe vor, die Ihre
+              Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der
+              Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen.
+            </p>
+            <p>
+              Für diese Anliegen genügt eine Nachricht an die unter Ziffer 1 genannten Kontaktdaten.
+              Eine automatisierte Entscheidungsfindung einschließlich Profiling im Sinne von
+              Art. 22 DSGVO setzen wir auf unserer Website nicht ein.
+            </p>
+            <p>
+              Sie haben außerdem das Recht, sich bei einer Datenschutzaufsichtsbehörde zu beschweren,
+              insbesondere am Ort Ihres gewöhnlichen Aufenthalts, Ihres Arbeitsplatzes oder des
+              mutmaßlichen Verstoßes. Für uns ist die Landesbeauftragte für Datenschutz und
+              Informationsfreiheit Nordrhein-Westfalen zuständig. Aktuelle Kontakt- und
+              Beschwerdemöglichkeiten: <a href="https://www.ldi.nrw.de/kontakt" target="_blank" rel="noopener noreferrer">LDI NRW</a>.
             </p>
 
-            <h3>Beschwerderecht bei der Aufsichtsbehörde</h3>
+            <h2>9. Sicherheit und Änderungen</h2>
             <p>
-              Im Falle von Verstößen gegen die DSGVO steht den Betroffenen ein Beschwerderecht bei
-              der zuständigen Aufsichtsbehörde zu. Zuständige Aufsichtsbehörde für Nordrhein-Westfalen
-              ist die:
-            </p>
-            <p>
-              <strong>Landesbeauftragte für Datenschutz und Informationsfreiheit NRW (LDI NRW)</strong><br />
-              Kavalleriestraße 2–4<br />
-              40213 Düsseldorf<br />
-              Telefon: +49 211 38424-0<br />
-              E-Mail: poststelle@ldi.nrw.de<br />
-              <a href="https://www.ldi.nrw.de" target="_blank" rel="noopener noreferrer">www.ldi.nrw.de</a>
-            </p>
-
-            <h2>6. Externe Links und soziale Medien</h2>
-            <p>
-              Diese Website enthält Links zu externen Plattformen (z.B. Instagram, Facebook). Beim
-              Anklicken dieser Links verlassen Sie unsere Website. Für die Inhalte und
-              Datenschutzpraktiken der verlinkten Seiten sind ausschließlich deren Betreiber
-              verantwortlich. Es werden beim Aufruf dieser Website keine Daten an soziale Netzwerke
-              übertragen (keine eingebetteten Social-Media-Plugins).
-            </p>
-
-            <h2>7. Aktualität und Änderung dieser Datenschutzerklärung</h2>
-            <p>
-              Diese Datenschutzerklärung ist aktuell gültig und hat den Stand Mai 2025. Durch die
-              Weiterentwicklung unserer Website und Angebote darüber oder aufgrund geänderter
-              gesetzlicher bzw. behördlicher Vorgaben kann es notwendig werden, diese
-              Datenschutzerklärung zu ändern. Die jeweils aktuelle Datenschutzerklärung kann jederzeit
-              auf der Website unter <a href="/datenschutz">hochstapler-burger.de/datenschutz</a> von
-              Ihnen abgerufen und ausgedruckt werden.
+              Die Verbindung zu unserer Website ist TLS-verschlüsselt. Diese Erklärung wird
+              angepasst, wenn sich unsere Dienste, die Verarbeitung oder die rechtlichen Vorgaben ändern.
             </p>
 
           </motion.div>

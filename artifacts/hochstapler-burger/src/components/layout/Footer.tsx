@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Facebook, Instagram, Mail, MapPin, Phone } from "lucide-react";
+import { Instagram, Mail, MapPin, Phone } from "lucide-react";
 import logoWeiss from "@/assets/images/logo-weiss.png";
 
 export function Footer() {
@@ -26,12 +26,8 @@ export function Footer() {
               Gutscheine verschenken
             </Link>
             <div className="flex space-x-4 pt-2">
-              {/* [PLACEHOLDER] Social Links */}
-              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-sidebar-border flex items-center justify-center hover:bg-accent hover:text-primary transition-colors" aria-label="Instagram">
+              <a href="https://www.instagram.com/hochstapler_burger/" target="_blank" rel="noopener noreferrer" className="w-11 h-11 rounded-full bg-sidebar-border flex items-center justify-center hover:bg-accent hover:text-primary transition-colors" aria-label="Hochstapler Burger auf Instagram (öffnet in neuem Tab)">
                 <Instagram size={20} />
-              </a>
-              <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-sidebar-border flex items-center justify-center hover:bg-accent hover:text-primary transition-colors" aria-label="Facebook">
-                <Facebook size={20} />
               </a>
             </div>
           </div>
@@ -46,7 +42,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-accent flex-shrink-0" size={18} />
-                <span className="text-muted-foreground">+49 251 287 46 555</span>
+                <a href="tel:+4925128746555" className="text-muted-foreground hover:text-accent">+49 251 287 46 555</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-accent flex-shrink-0" size={18} />

@@ -287,6 +287,12 @@ export default function ReservierungPage() {
                     />
                   </div>
 
+                  <p className="text-xs text-muted-foreground">
+                    Ihre Angaben werden zur Bearbeitung der Gruppenanfrage per E-Mail an unser Restaurant gesendet.
+                    Weitere Informationen finden Sie in der{" "}
+                    <a href="/datenschutz#kontakt" className="underline underline-offset-4">Datenschutzerklärung</a>.
+                  </p>
+
                   {sendError && (
                     <p className="text-sm text-red-600 bg-red-50 border border-red-200 p-3 rounded">{sendError}</p>
                   )}
